@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-11-30T06:03:25.061Z",
+  "exportedAt": "2026-12-01T05:47:40.322Z",
   "auto": true,
   "masterVersion": "2026-07-26-batches-1-20",
   "state": {
@@ -3273,10 +3273,10 @@
         "learnCount": 1
       }
     ],
-    "totalCorrect": 7478,
-    "totalAttempts": 8676,
-    "lastSessionDate": "2026-11-30",
-    "streak": 1,
+    "totalCorrect": 7546,
+    "totalAttempts": 8769,
+    "lastSessionDate": "2026-12-01",
+    "streak": 2,
     "history": [
       {
         "date": "2026-06-02",
@@ -5192,6 +5192,13 @@
         "date": "2026-11-30",
         "climbed": 0,
         "score": 11,
+        "total": 20,
+        "mode": "learn"
+      },
+      {
+        "date": "2026-12-01",
+        "climbed": 0,
+        "score": 9,
         "total": 20,
         "mode": "learn"
       }
@@ -10684,20 +10691,20 @@
       },
       "revive": {
         "box": 0,
-        "due": "2026-11-30",
+        "due": "2026-12-01",
         "correct": 0,
-        "wrong": 2,
-        "seenAt": "2026-11-30",
-        "learnedAt": "2026-11-30",
+        "wrong": 3,
+        "seenAt": "2026-12-01",
+        "learnedAt": "2026-12-01",
         "everLearned": true
       },
       "primitive": {
-        "box": 1,
+        "box": 0,
         "due": "2026-12-01",
         "correct": 1,
-        "wrong": 1,
-        "seenAt": "2026-11-30",
-        "learnedAt": "2026-11-30",
+        "wrong": 2,
+        "seenAt": "2026-12-01",
+        "learnedAt": "2026-12-01",
         "everLearned": true
       },
       "deed": {
@@ -10711,20 +10718,20 @@
       },
       "commute": {
         "box": 0,
-        "due": "2026-11-30",
+        "due": "2026-12-01",
         "correct": 0,
-        "wrong": 2,
-        "seenAt": "2026-11-30",
-        "learnedAt": "2026-11-30",
+        "wrong": 3,
+        "seenAt": "2026-12-01",
+        "learnedAt": "2026-12-01",
         "everLearned": true
       },
       "terrific": {
-        "box": 1,
-        "due": "2026-12-01",
-        "correct": 1,
+        "box": 2,
+        "due": "2026-12-03",
+        "correct": 2,
         "wrong": 1,
-        "seenAt": "2026-11-30",
-        "learnedAt": "2026-11-30",
+        "seenAt": "2026-12-01",
+        "learnedAt": "2026-12-01",
         "everLearned": true
       },
       "hospitality": {
@@ -10747,56 +10754,146 @@
       },
       "rational": {
         "box": 0,
-        "due": "2026-11-30",
+        "due": "2026-12-01",
         "correct": 0,
-        "wrong": 2,
-        "seenAt": "2026-11-30",
-        "learnedAt": "2026-11-30",
+        "wrong": 3,
+        "seenAt": "2026-12-01",
+        "learnedAt": "2026-12-01",
         "everLearned": true
       },
       "flourish": {
-        "box": 1,
-        "due": "2026-12-01",
-        "correct": 1,
+        "box": 2,
+        "due": "2026-12-03",
+        "correct": 2,
         "wrong": 1,
-        "seenAt": "2026-11-30",
-        "learnedAt": "2026-11-30",
+        "seenAt": "2026-12-01",
+        "learnedAt": "2026-12-01",
         "everLearned": true
       },
       "eternal": {
-        "box": 0,
-        "due": "2026-11-30",
-        "correct": 1,
+        "box": 1,
+        "due": "2026-12-02",
+        "correct": 2,
         "wrong": 1,
-        "seenAt": "2026-11-30",
-        "learnedAt": "2026-11-30",
+        "seenAt": "2026-12-01",
+        "learnedAt": "2026-12-01",
         "everLearned": true
       },
       "feast": {
-        "box": 0,
-        "due": "2026-11-30",
-        "correct": 0,
+        "box": 1,
+        "due": "2026-12-02",
+        "correct": 1,
         "wrong": 1,
-        "seenAt": "2026-11-30",
-        "learnedAt": "2026-11-30",
+        "seenAt": "2026-12-01",
+        "learnedAt": "2026-12-01",
         "everLearned": true
       },
       "optimistic": {
-        "box": 0,
-        "due": "2026-11-30",
-        "correct": 0,
+        "box": 1,
+        "due": "2026-12-02",
+        "correct": 1,
         "wrong": 1,
-        "seenAt": "2026-11-30",
-        "learnedAt": "2026-11-30",
+        "seenAt": "2026-12-01",
+        "learnedAt": "2026-12-01",
         "everLearned": true
       },
       "thereby": {
+        "box": 1,
+        "due": "2026-12-02",
+        "correct": 1,
+        "wrong": 1,
+        "seenAt": "2026-12-01",
+        "learnedAt": "2026-12-01",
+        "everLearned": true
+      },
+      "exotic": {
         "box": 0,
-        "due": "2026-11-30",
+        "due": "2026-12-01",
         "correct": 0,
         "wrong": 1,
-        "seenAt": "2026-11-30",
-        "learnedAt": "2026-11-30",
+        "seenAt": "2026-12-01",
+        "learnedAt": "2026-12-01",
+        "everLearned": true
+      },
+      "adhere": {
+        "box": 0,
+        "due": "2026-12-01",
+        "correct": 0,
+        "wrong": 1,
+        "seenAt": "2026-12-01",
+        "learnedAt": "2026-12-01",
+        "everLearned": true
+      },
+      "frighten": {
+        "box": 1,
+        "due": "2026-12-02",
+        "correct": 1,
+        "wrong": 0,
+        "seenAt": "2026-12-01",
+        "learnedAt": "2026-12-01",
+        "everLearned": true
+      },
+      "gradual": {
+        "box": 0,
+        "due": "2026-12-01",
+        "correct": 0,
+        "wrong": 1,
+        "seenAt": "2026-12-01",
+        "learnedAt": "2026-12-01",
+        "everLearned": true
+      },
+      "grind": {
+        "box": 0,
+        "due": "2026-12-01",
+        "correct": 0,
+        "wrong": 1,
+        "seenAt": "2026-12-01",
+        "learnedAt": "2026-12-01",
+        "everLearned": true
+      },
+      "doctrine": {
+        "box": 0,
+        "due": "2026-12-01",
+        "correct": 0,
+        "wrong": 1,
+        "seenAt": "2026-12-01",
+        "learnedAt": "2026-12-01",
+        "everLearned": true
+      },
+      "ethical": {
+        "box": 0,
+        "due": "2026-12-01",
+        "correct": 0,
+        "wrong": 1,
+        "seenAt": "2026-12-01",
+        "learnedAt": "2026-12-01",
+        "everLearned": true
+      },
+      "gaze": {
+        "box": 1,
+        "due": "2026-12-02",
+        "correct": 1,
+        "wrong": 0,
+        "seenAt": "2026-12-01",
+        "learnedAt": "2026-12-01",
+        "everLearned": true
+      },
+      "literacy": {
+        "box": 0,
+        "due": "2026-12-01",
+        "correct": 0,
+        "wrong": 1,
+        "seenAt": "2026-12-01",
+        "learnedAt": "2026-12-01",
+        "everLearned": true
+      },
+      "alternate": {
+        "box": 1,
+        "due": "2026-12-02",
+        "correct": 1,
+        "wrong": 0,
+        "seenAt": "2026-12-01",
+        "learnedAt": "2026-12-01",
         "everLearned": true
       }
     },
