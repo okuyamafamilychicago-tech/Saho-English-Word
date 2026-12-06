@@ -1727,14 +1727,44 @@ function newCount() {
 }
 
 // ---------- audio (browser built-in, no internet) ----------
+// 🔊 読み上げ
+// ブラウザの 音声リストは ページを 開いた 直後は 空で、少し あとから 届く。
+// 届く前に しゃべらせようと すると 無音に なるので、来るまで 待ってから 鳴らす。
+let _voices = [];
+function loadVoices() {
+  try { _voices = window.speechSynthesis ? (speechSynthesis.getVoices() || []) : []; }
+  catch (e) { _voices = []; }
+  return _voices.length;
+}
+if ("speechSynthesis" in window) {
+  loadVoices();
+  try { speechSynthesis.addEventListener("voiceschanged", loadVoices); } catch (e) {}
+}
+// 英語の 声を えらぶ（en-US → en → なければ ブラウザ任せ）
+function pickEnVoice() {
+  if (!_voices.length) loadVoices();
+  return _voices.find(v => /^en[-_]us/i.test(v.lang))
+      || _voices.find(v => /^en/i.test(v.lang))
+      || null;
+}
 function speak(text) {
-  try {
-    if (!("speechSynthesis" in window)) return;
-    speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance(text);
-    u.lang = "en-US"; u.rate = 0.9;
-    speechSynthesis.speak(u);
-  } catch (e) {}
+  if (!text || !("speechSynthesis" in window)) return;
+  const say = (tries) => {
+    try {
+      if (!_voices.length && loadVoices() === 0 && tries > 0) {
+        setTimeout(() => say(tries - 1), 250);   // 音声リスト 待ち
+        return;
+      }
+      speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(text);
+      const v = pickEnVoice();
+      if (v) u.voice = v;
+      u.lang = (v && v.lang) || "en-US";
+      u.rate = 0.9;
+      speechSynthesis.speak(u);
+    } catch (e) {}
+  };
+  say(8);   // 最大 2秒ほど 待つ
 }
 
 // ロードマップ SVG テーマ切り替え（forest / ac）
@@ -2789,6 +2819,9 @@ function renderRecallQuiz() {
       </div>
       <div class="q-prompt">${q.prompt}</div>
       <div class="q-content ${q.isWord ? 'word' : ''}">${q.content}</div>
+      <div style="text-align:center; margin:4px 0 2px">
+        <button class="audio-btn" data-w="${esc(w.word)}" onclick="speak(this.dataset.w)">🔊</button>
+      </div>
       <div class="choices" id="choices">
         ${q.choices.map((c, i) => `
           <button class="choice" data-key="${esc(c.key)}" onclick="answerLearn(${i})">
@@ -2822,6 +2855,9 @@ function renderUseQuiz() {
       </div>
       <div class="q-prompt">${q.prompt}</div>
       <div class="q-content ${q.isWord ? 'word' : ''}">${q.content}</div>
+      <div style="text-align:center; margin:4px 0 2px">
+        <button class="audio-btn" data-w="${esc(w.word)}" onclick="speak(this.dataset.w)">🔊</button>
+      </div>
       <div class="choices" id="choices">
         ${q.choices.map((c, i) => `
           <button class="choice" data-key="${esc(c.key)}" onclick="answerLearn(${i})">
@@ -2889,6 +2925,9 @@ function renderChallengeInput() {
       </div>
       <div class="q-prompt">✍️ <b>チャレンジ</b>！スペルを 自分で 入力してみよう。<br><span style="font-size:0.74rem; color:var(--ink-soft); font-weight:600">できなくても OK。TRYが だいじ 💪</span></div>
       <div class="q-content">${sentence}</div>
+      <div style="text-align:center; margin:4px 0 2px">
+        <button class="audio-btn" data-w="${esc(w.word)}" onclick="speak(this.dataset.w)">🔊</button>
+      </div>
       <div class="use-hint">
         いみ: <b>${esc(w.def || "")}</b>
         ${w.exJa ? `<span class="ja">${esc(w.exJa)}</span>` : ""}
