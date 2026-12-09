@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-08T16:27:04.217Z",
+  "exportedAt": "2026-12-09T06:07:00.238Z",
   "auto": true,
   "masterVersion": "2026-07-26-batches-1-20",
   "state": {
@@ -3249,6 +3249,46 @@
         "word": "primitive",
         "masteredAt": "2026-12-08",
         "mode": "test"
+      },
+      {
+        "word": "commute",
+        "masteredAt": "2026-12-09",
+        "mode": "test"
+      },
+      {
+        "word": "doctrine",
+        "masteredAt": "2026-12-09",
+        "mode": "test"
+      },
+      {
+        "word": "aesthetic",
+        "masteredAt": "2026-12-09",
+        "mode": "test"
+      },
+      {
+        "word": "gradual",
+        "masteredAt": "2026-12-09",
+        "mode": "test"
+      },
+      {
+        "word": "grind",
+        "masteredAt": "2026-12-09",
+        "mode": "test"
+      },
+      {
+        "word": "fluent",
+        "masteredAt": "2026-12-09",
+        "mode": "test"
+      },
+      {
+        "word": "inhabit",
+        "masteredAt": "2026-12-09",
+        "mode": "test"
+      },
+      {
+        "word": "exotic",
+        "masteredAt": "2026-12-09",
+        "mode": "test"
       }
     ],
     "testWrong": [
@@ -3313,10 +3353,10 @@
         "learnCount": 1
       }
     ],
-    "totalCorrect": 7642,
-    "totalAttempts": 8887,
-    "lastSessionDate": "2026-12-08",
-    "streak": 2,
+    "totalCorrect": 7666,
+    "totalAttempts": 8911,
+    "lastSessionDate": "2026-12-09",
+    "streak": 3,
     "history": [
       {
         "date": "2026-06-02",
@@ -5251,6 +5291,13 @@
       },
       {
         "date": "2026-12-08",
+        "climbed": 8,
+        "score": 24,
+        "total": 24,
+        "mode": "test"
+      },
+      {
+        "date": "2026-12-09",
         "climbed": 8,
         "score": 24,
         "total": 24,
@@ -10555,11 +10602,11 @@
         "everLearned": true
       },
       "aesthetic": {
-        "box": 4,
-        "due": "2026-12-08",
-        "correct": 5,
+        "box": 5,
+        "due": "2026-12-25",
+        "correct": 8,
         "wrong": 2,
-        "seenAt": "2026-11-30",
+        "seenAt": "2026-12-09",
         "learnedAt": "2026-11-30",
         "everLearned": true
       },
@@ -10627,20 +10674,20 @@
         "everLearned": true
       },
       "fluent": {
-        "box": 4,
-        "due": "2026-12-08",
-        "correct": 4,
+        "box": 5,
+        "due": "2026-12-25",
+        "correct": 7,
         "wrong": 0,
-        "seenAt": "2026-11-30",
+        "seenAt": "2026-12-09",
         "learnedAt": "2026-11-30",
         "everLearned": true
       },
       "inhabit": {
-        "box": 4,
-        "due": "2026-12-08",
-        "correct": 4,
+        "box": 5,
+        "due": "2026-12-25",
+        "correct": 7,
         "wrong": 0,
-        "seenAt": "2026-11-30",
+        "seenAt": "2026-12-09",
         "learnedAt": "2026-11-30",
         "everLearned": true
       },
@@ -10771,11 +10818,11 @@
         "everLearned": true
       },
       "commute": {
-        "box": 0,
-        "due": "2026-12-07",
-        "correct": 0,
+        "box": 3,
+        "due": "2026-12-13",
+        "correct": 3,
         "wrong": 4,
-        "seenAt": "2026-12-07",
+        "seenAt": "2026-12-09",
         "learnedAt": "2026-12-07",
         "everLearned": true
       },
@@ -10861,11 +10908,11 @@
         "everLearned": true
       },
       "exotic": {
-        "box": 0,
-        "due": "2026-12-07",
-        "correct": 0,
+        "box": 3,
+        "due": "2026-12-13",
+        "correct": 3,
         "wrong": 2,
-        "seenAt": "2026-12-07",
+        "seenAt": "2026-12-09",
         "learnedAt": "2026-12-07",
         "everLearned": true
       },
@@ -10888,29 +10935,29 @@
         "everLearned": true
       },
       "gradual": {
-        "box": 0,
-        "due": "2026-12-07",
-        "correct": 0,
+        "box": 3,
+        "due": "2026-12-13",
+        "correct": 3,
         "wrong": 2,
-        "seenAt": "2026-12-07",
+        "seenAt": "2026-12-09",
         "learnedAt": "2026-12-07",
         "everLearned": true
       },
       "grind": {
-        "box": 0,
-        "due": "2026-12-07",
-        "correct": 0,
+        "box": 3,
+        "due": "2026-12-13",
+        "correct": 3,
         "wrong": 2,
-        "seenAt": "2026-12-07",
+        "seenAt": "2026-12-09",
         "learnedAt": "2026-12-07",
         "everLearned": true
       },
       "doctrine": {
-        "box": 0,
-        "due": "2026-12-07",
-        "correct": 0,
+        "box": 3,
+        "due": "2026-12-13",
+        "correct": 3,
         "wrong": 2,
-        "seenAt": "2026-12-07",
+        "seenAt": "2026-12-09",
         "learnedAt": "2026-12-07",
         "everLearned": true
       },
