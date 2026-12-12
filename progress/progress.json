@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-11T06:41:18.264Z",
+  "exportedAt": "2026-12-12T07:43:07.554Z",
   "auto": true,
   "masterVersion": "2026-07-26-batches-1-20",
   "state": {
@@ -3289,6 +3289,41 @@
         "word": "exotic",
         "masteredAt": "2026-12-09",
         "mode": "test"
+      },
+      {
+        "word": "merchandise",
+        "masteredAt": "2026-12-12",
+        "mode": "test"
+      },
+      {
+        "word": "chill",
+        "masteredAt": "2026-12-12",
+        "mode": "test"
+      },
+      {
+        "word": "textile",
+        "masteredAt": "2026-12-12",
+        "mode": "test"
+      },
+      {
+        "word": "outbreak",
+        "masteredAt": "2026-12-12",
+        "mode": "test"
+      },
+      {
+        "word": "worthwhile",
+        "masteredAt": "2026-12-12",
+        "mode": "test"
+      },
+      {
+        "word": "literacy",
+        "masteredAt": "2026-12-12",
+        "mode": "test"
+      },
+      {
+        "word": "wicked",
+        "masteredAt": "2026-12-12",
+        "mode": "test"
       }
     ],
     "testWrong": [
@@ -3351,12 +3386,17 @@
         "word": "guarantee",
         "at": "2026-11-22",
         "learnCount": 1
+      },
+      {
+        "word": "ethical",
+        "at": "2026-12-12",
+        "learnCount": 0
       }
     ],
-    "totalCorrect": 7740,
-    "totalAttempts": 8994,
-    "lastSessionDate": "2026-12-11",
-    "streak": 1,
+    "totalCorrect": 7779,
+    "totalAttempts": 9036,
+    "lastSessionDate": "2026-12-12",
+    "streak": 2,
     "history": [
       {
         "date": "2026-06-02",
@@ -5309,6 +5349,13 @@
         "score": 14,
         "total": 20,
         "mode": "learn"
+      },
+      {
+        "date": "2026-12-12",
+        "climbed": 7,
+        "score": 24,
+        "total": 25,
+        "mode": "test"
       }
     ],
     "srs": {
@@ -10969,11 +11016,11 @@
         "everLearned": true
       },
       "ethical": {
-        "box": 0,
-        "due": "2026-12-11",
-        "correct": 1,
-        "wrong": 2,
-        "seenAt": "2026-12-11",
+        "box": 3,
+        "due": "2026-12-16",
+        "correct": 4,
+        "wrong": 3,
+        "seenAt": "2026-12-12",
         "learnedAt": "2026-12-11",
         "everLearned": true
       },
@@ -10987,11 +11034,11 @@
         "everLearned": true
       },
       "literacy": {
-        "box": 0,
-        "due": "2026-12-11",
-        "correct": 1,
+        "box": 3,
+        "due": "2026-12-16",
+        "correct": 4,
         "wrong": 2,
-        "seenAt": "2026-12-11",
+        "seenAt": "2026-12-12",
         "learnedAt": "2026-12-11",
         "everLearned": true
       },
@@ -11005,56 +11052,56 @@
         "everLearned": true
       },
       "wicked": {
-        "box": 0,
-        "due": "2026-12-11",
-        "correct": 0,
+        "box": 3,
+        "due": "2026-12-16",
+        "correct": 3,
         "wrong": 1,
-        "seenAt": "2026-12-11",
+        "seenAt": "2026-12-12",
         "learnedAt": "2026-12-11",
         "everLearned": true
       },
       "textile": {
-        "box": 1,
-        "due": "2026-12-12",
-        "correct": 1,
+        "box": 4,
+        "due": "2026-12-20",
+        "correct": 4,
         "wrong": 0,
-        "seenAt": "2026-12-11",
+        "seenAt": "2026-12-12",
         "learnedAt": "2026-12-11",
         "everLearned": true
       },
       "chill": {
-        "box": 1,
-        "due": "2026-12-12",
-        "correct": 1,
+        "box": 4,
+        "due": "2026-12-20",
+        "correct": 4,
         "wrong": 0,
-        "seenAt": "2026-12-11",
+        "seenAt": "2026-12-12",
         "learnedAt": "2026-12-11",
         "everLearned": true
       },
       "worthwhile": {
-        "box": 0,
-        "due": "2026-12-11",
-        "correct": 0,
+        "box": 3,
+        "due": "2026-12-16",
+        "correct": 3,
         "wrong": 1,
-        "seenAt": "2026-12-11",
+        "seenAt": "2026-12-12",
         "learnedAt": "2026-12-11",
         "everLearned": true
       },
       "outbreak": {
-        "box": 1,
-        "due": "2026-12-12",
-        "correct": 1,
+        "box": 4,
+        "due": "2026-12-20",
+        "correct": 4,
         "wrong": 0,
-        "seenAt": "2026-12-11",
+        "seenAt": "2026-12-12",
         "learnedAt": "2026-12-11",
         "everLearned": true
       },
       "merchandise": {
-        "box": 0,
-        "due": "2026-12-11",
-        "correct": 0,
+        "box": 3,
+        "due": "2026-12-16",
+        "correct": 3,
         "wrong": 1,
-        "seenAt": "2026-12-11",
+        "seenAt": "2026-12-12",
         "learnedAt": "2026-12-11",
         "everLearned": true
       }
