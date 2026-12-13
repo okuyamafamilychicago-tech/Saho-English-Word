@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-12T07:43:07.554Z",
+  "exportedAt": "2026-12-13T06:53:09.369Z",
   "auto": true,
   "masterVersion": "2026-07-26-batches-1-20",
   "state": {
@@ -3324,6 +3324,46 @@
         "word": "wicked",
         "masteredAt": "2026-12-12",
         "mode": "test"
+      },
+      {
+        "word": "eternal",
+        "masteredAt": "2026-12-13",
+        "mode": "test"
+      },
+      {
+        "word": "adhere",
+        "masteredAt": "2026-12-13",
+        "mode": "test"
+      },
+      {
+        "word": "feast",
+        "masteredAt": "2026-12-13",
+        "mode": "test"
+      },
+      {
+        "word": "deed",
+        "masteredAt": "2026-12-13",
+        "mode": "test"
+      },
+      {
+        "word": "brutal",
+        "masteredAt": "2026-12-13",
+        "mode": "test"
+      },
+      {
+        "word": "rational",
+        "masteredAt": "2026-12-13",
+        "mode": "test"
+      },
+      {
+        "word": "rally",
+        "masteredAt": "2026-12-13",
+        "mode": "test"
+      },
+      {
+        "word": "thereby",
+        "masteredAt": "2026-12-13",
+        "mode": "test"
       }
     ],
     "testWrong": [
@@ -3393,10 +3433,10 @@
         "learnCount": 0
       }
     ],
-    "totalCorrect": 7779,
-    "totalAttempts": 9036,
-    "lastSessionDate": "2026-12-12",
-    "streak": 2,
+    "totalCorrect": 7803,
+    "totalAttempts": 9060,
+    "lastSessionDate": "2026-12-13",
+    "streak": 3,
     "history": [
       {
         "date": "2026-06-02",
@@ -5355,6 +5395,13 @@
         "climbed": 7,
         "score": 24,
         "total": 25,
+        "mode": "test"
+      },
+      {
+        "date": "2026-12-13",
+        "climbed": 8,
+        "score": 24,
+        "total": 24,
         "mode": "test"
       }
     ],
@@ -10504,10 +10551,10 @@
       },
       "brutal": {
         "box": 5,
-        "due": "2026-12-16",
-        "correct": 5,
+        "due": "2026-12-29",
+        "correct": 8,
         "wrong": 0,
-        "seenAt": "2026-11-30",
+        "seenAt": "2026-12-13",
         "learnedAt": "2026-11-30",
         "everLearned": true
       },
@@ -10584,11 +10631,11 @@
         "everLearned": true
       },
       "rally": {
-        "box": 2,
-        "due": "2026-12-13",
-        "correct": 4,
+        "box": 5,
+        "due": "2026-12-29",
+        "correct": 7,
         "wrong": 3,
-        "seenAt": "2026-12-11",
+        "seenAt": "2026-12-13",
         "learnedAt": "2026-12-11",
         "everLearned": true
       },
@@ -10863,11 +10910,11 @@
         "everLearned": true
       },
       "deed": {
-        "box": 4,
-        "due": "2026-12-19",
-        "correct": 4,
+        "box": 5,
+        "due": "2026-12-29",
+        "correct": 7,
         "wrong": 0,
-        "seenAt": "2026-12-11",
+        "seenAt": "2026-12-13",
         "learnedAt": "2026-12-11",
         "everLearned": true
       },
@@ -10908,11 +10955,11 @@
         "everLearned": true
       },
       "rational": {
-        "box": 2,
-        "due": "2026-12-13",
-        "correct": 2,
+        "box": 5,
+        "due": "2026-12-29",
+        "correct": 5,
         "wrong": 3,
-        "seenAt": "2026-12-11",
+        "seenAt": "2026-12-13",
         "learnedAt": "2026-12-11",
         "everLearned": true
       },
@@ -10926,20 +10973,20 @@
         "everLearned": true
       },
       "eternal": {
-        "box": 3,
-        "due": "2026-12-15",
-        "correct": 4,
+        "box": 5,
+        "due": "2026-12-29",
+        "correct": 7,
         "wrong": 1,
-        "seenAt": "2026-12-11",
+        "seenAt": "2026-12-13",
         "learnedAt": "2026-12-11",
         "everLearned": true
       },
       "feast": {
-        "box": 3,
-        "due": "2026-12-15",
-        "correct": 3,
+        "box": 5,
+        "due": "2026-12-29",
+        "correct": 6,
         "wrong": 1,
-        "seenAt": "2026-12-11",
+        "seenAt": "2026-12-13",
         "learnedAt": "2026-12-11",
         "everLearned": true
       },
@@ -10953,11 +11000,11 @@
         "everLearned": true
       },
       "thereby": {
-        "box": 3,
-        "due": "2026-12-15",
-        "correct": 3,
+        "box": 5,
+        "due": "2026-12-29",
+        "correct": 6,
         "wrong": 1,
-        "seenAt": "2026-12-11",
+        "seenAt": "2026-12-13",
         "learnedAt": "2026-12-11",
         "everLearned": true
       },
@@ -10971,11 +11018,11 @@
         "everLearned": true
       },
       "adhere": {
-        "box": 2,
-        "due": "2026-12-13",
-        "correct": 2,
+        "box": 5,
+        "due": "2026-12-29",
+        "correct": 5,
         "wrong": 1,
-        "seenAt": "2026-12-11",
+        "seenAt": "2026-12-13",
         "learnedAt": "2026-12-11",
         "everLearned": true
       },
