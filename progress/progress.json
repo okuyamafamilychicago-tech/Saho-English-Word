@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-14T05:29:06.353Z",
+  "exportedAt": "2026-12-16T05:33:22.979Z",
   "auto": true,
   "masterVersion": "2026-07-26-batches-1-20",
   "state": {
@@ -3364,6 +3364,26 @@
         "word": "thereby",
         "masteredAt": "2026-12-13",
         "mode": "test"
+      },
+      {
+        "word": "furnish",
+        "masteredAt": "2026-12-16",
+        "mode": "test"
+      },
+      {
+        "word": "manuscript",
+        "masteredAt": "2026-12-16",
+        "mode": "test"
+      },
+      {
+        "word": "optimistic",
+        "masteredAt": "2026-12-16",
+        "mode": "test"
+      },
+      {
+        "word": "fascinate",
+        "masteredAt": "2026-12-16",
+        "mode": "test"
       }
     ],
     "testWrong": [
@@ -3431,12 +3451,32 @@
         "word": "ethical",
         "at": "2026-12-12",
         "learnCount": 1
+      },
+      {
+        "word": "endeavor",
+        "at": "2026-12-16",
+        "learnCount": 0
+      },
+      {
+        "word": "prescribe",
+        "at": "2026-12-16",
+        "learnCount": 0
+      },
+      {
+        "word": "spacious",
+        "at": "2026-12-16",
+        "learnCount": 0
+      },
+      {
+        "word": "likelihood",
+        "at": "2026-12-16",
+        "learnCount": 0
       }
     ],
-    "totalCorrect": 7835,
-    "totalAttempts": 9097,
-    "lastSessionDate": "2026-12-14",
-    "streak": 4,
+    "totalCorrect": 7861,
+    "totalAttempts": 9133,
+    "lastSessionDate": "2026-12-16",
+    "streak": 1,
     "history": [
       {
         "date": "2026-06-02",
@@ -5410,6 +5450,13 @@
         "score": 8,
         "total": 11,
         "mode": "learn"
+      },
+      {
+        "date": "2026-12-16",
+        "climbed": 4,
+        "score": 23,
+        "total": 29,
+        "mode": "test"
       }
     ],
     "srs": {
@@ -10998,11 +11045,11 @@
         "everLearned": true
       },
       "optimistic": {
-        "box": 3,
-        "due": "2026-12-15",
-        "correct": 3,
+        "box": 5,
+        "due": "2027-01-01",
+        "correct": 6,
         "wrong": 1,
-        "seenAt": "2026-12-11",
+        "seenAt": "2026-12-16",
         "learnedAt": "2026-12-11",
         "everLearned": true
       },
@@ -11160,56 +11207,56 @@
         "everLearned": true
       },
       "spacious": {
-        "box": 1,
-        "due": "2026-12-15",
-        "correct": 1,
-        "wrong": 0,
-        "seenAt": "2026-12-14",
+        "box": 3,
+        "due": "2026-12-20",
+        "correct": 4,
+        "wrong": 1,
+        "seenAt": "2026-12-16",
         "learnedAt": "2026-12-14",
         "everLearned": true
       },
       "furnish": {
-        "box": 1,
-        "due": "2026-12-15",
-        "correct": 1,
+        "box": 4,
+        "due": "2026-12-24",
+        "correct": 4,
         "wrong": 0,
-        "seenAt": "2026-12-14",
+        "seenAt": "2026-12-16",
         "learnedAt": "2026-12-14",
         "everLearned": true
       },
       "manuscript": {
-        "box": 1,
-        "due": "2026-12-15",
-        "correct": 1,
+        "box": 4,
+        "due": "2026-12-24",
+        "correct": 4,
         "wrong": 0,
-        "seenAt": "2026-12-14",
+        "seenAt": "2026-12-16",
         "learnedAt": "2026-12-14",
         "everLearned": true
       },
       "likelihood": {
-        "box": 1,
-        "due": "2026-12-15",
-        "correct": 1,
-        "wrong": 0,
-        "seenAt": "2026-12-14",
+        "box": 3,
+        "due": "2026-12-20",
+        "correct": 4,
+        "wrong": 1,
+        "seenAt": "2026-12-16",
         "learnedAt": "2026-12-14",
         "everLearned": true
       },
       "prescribe": {
         "box": 0,
-        "due": "2026-12-14",
-        "correct": 0,
-        "wrong": 1,
-        "seenAt": "2026-12-14",
+        "due": "2026-12-16",
+        "correct": 2,
+        "wrong": 4,
+        "seenAt": "2026-12-16",
         "learnedAt": "2026-12-14",
         "everLearned": true
       },
       "fascinate": {
-        "box": 1,
-        "due": "2026-12-15",
-        "correct": 1,
+        "box": 4,
+        "due": "2026-12-24",
+        "correct": 4,
         "wrong": 0,
-        "seenAt": "2026-12-14",
+        "seenAt": "2026-12-16",
         "learnedAt": "2026-12-14",
         "everLearned": true
       },
@@ -11232,11 +11279,11 @@
         "everLearned": true
       },
       "endeavor": {
-        "box": 0,
-        "due": "2026-12-14",
-        "correct": 0,
-        "wrong": 1,
-        "seenAt": "2026-12-14",
+        "box": 3,
+        "due": "2026-12-20",
+        "correct": 3,
+        "wrong": 2,
+        "seenAt": "2026-12-16",
         "learnedAt": "2026-12-14",
         "everLearned": true
       },
