@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-29T07:53:19.734Z",
+  "exportedAt": "2026-12-30T23:29:54.500Z",
   "auto": true,
   "masterVersion": "2026-07-26-batches-1-20",
   "state": {
@@ -3434,6 +3434,41 @@
         "word": "omit",
         "masteredAt": "2026-12-29",
         "mode": "test"
+      },
+      {
+        "word": "ethical",
+        "masteredAt": "2026-12-30",
+        "mode": "test"
+      },
+      {
+        "word": "hospitality",
+        "masteredAt": "2026-12-30",
+        "mode": "test"
+      },
+      {
+        "word": "linguistic",
+        "masteredAt": "2026-12-30",
+        "mode": "test"
+      },
+      {
+        "word": "constraint",
+        "masteredAt": "2026-12-30",
+        "mode": "test"
+      },
+      {
+        "word": "likelihood",
+        "masteredAt": "2026-12-30",
+        "mode": "test"
+      },
+      {
+        "word": "acquaintance",
+        "masteredAt": "2026-12-30",
+        "mode": "test"
+      },
+      {
+        "word": "prevail",
+        "masteredAt": "2026-12-30",
+        "mode": "test"
       }
     ],
     "testWrong": [
@@ -3498,29 +3533,14 @@
         "learnCount": 1
       },
       {
-        "word": "ethical",
-        "at": "2026-12-12",
-        "learnCount": 4
-      },
-      {
         "word": "endeavor",
-        "at": "2026-12-16",
+        "at": "2026-12-30",
         "learnCount": 2
       },
       {
         "word": "spacious",
         "at": "2026-12-16",
         "learnCount": 2
-      },
-      {
-        "word": "likelihood",
-        "at": "2026-12-16",
-        "learnCount": 2
-      },
-      {
-        "word": "constraint",
-        "at": "2026-12-29",
-        "learnCount": 0
       },
       {
         "word": "pedestrian",
@@ -3533,10 +3553,10 @@
         "learnCount": 0
       }
     ],
-    "totalCorrect": 8077,
-    "totalAttempts": 9398,
-    "lastSessionDate": "2026-12-29",
-    "streak": 2,
+    "totalCorrect": 8101,
+    "totalAttempts": 9423,
+    "lastSessionDate": "2026-12-30",
+    "streak": 3,
     "history": [
       {
         "date": "2026-06-02",
@@ -5551,6 +5571,13 @@
         "climbed": 5,
         "score": 24,
         "total": 27,
+        "mode": "test"
+      },
+      {
+        "date": "2026-12-30",
+        "climbed": 7,
+        "score": 24,
+        "total": 25,
         "mode": "test"
       }
     ],
@@ -11033,10 +11060,10 @@
       },
       "prevail": {
         "box": 5,
-        "due": "2027-01-04",
-        "correct": 6,
+        "due": "2027-01-15",
+        "correct": 9,
         "wrong": 1,
-        "seenAt": "2026-12-19",
+        "seenAt": "2026-12-30",
         "learnedAt": "2026-12-19",
         "everLearned": true
       },
@@ -11087,10 +11114,10 @@
       },
       "hospitality": {
         "box": 5,
-        "due": "2027-01-04",
-        "correct": 5,
+        "due": "2027-01-15",
+        "correct": 8,
         "wrong": 0,
-        "seenAt": "2026-12-19",
+        "seenAt": "2026-12-30",
         "learnedAt": "2026-12-19",
         "everLearned": true
       },
@@ -11212,11 +11239,11 @@
         "everLearned": true
       },
       "ethical": {
-        "box": 3,
-        "due": "2027-01-01",
-        "correct": 6,
+        "box": 5,
+        "due": "2027-01-15",
+        "correct": 9,
         "wrong": 5,
-        "seenAt": "2026-12-28",
+        "seenAt": "2026-12-30",
         "learnedAt": "2026-12-28",
         "everLearned": true
       },
@@ -11330,10 +11357,10 @@
       },
       "likelihood": {
         "box": 5,
-        "due": "2027-01-13",
-        "correct": 6,
+        "due": "2027-01-15",
+        "correct": 9,
         "wrong": 1,
-        "seenAt": "2026-12-28",
+        "seenAt": "2026-12-30",
         "learnedAt": "2026-12-28",
         "everLearned": true
       },
@@ -11375,10 +11402,10 @@
       },
       "endeavor": {
         "box": 5,
-        "due": "2027-01-13",
-        "correct": 5,
-        "wrong": 2,
-        "seenAt": "2026-12-28",
+        "due": "2027-01-15",
+        "correct": 8,
+        "wrong": 3,
+        "seenAt": "2026-12-30",
         "learnedAt": "2026-12-28",
         "everLearned": true
       },
@@ -11437,11 +11464,11 @@
         "everLearned": true
       },
       "linguistic": {
-        "box": 3,
-        "due": "2027-01-01",
-        "correct": 3,
+        "box": 5,
+        "due": "2027-01-15",
+        "correct": 6,
         "wrong": 0,
-        "seenAt": "2026-12-28",
+        "seenAt": "2026-12-30",
         "learnedAt": "2026-12-28",
         "everLearned": true
       },
@@ -11473,20 +11500,20 @@
         "everLearned": true
       },
       "constraint": {
-        "box": 3,
-        "due": "2027-01-02",
-        "correct": 3,
+        "box": 5,
+        "due": "2027-01-15",
+        "correct": 6,
         "wrong": 4,
-        "seenAt": "2026-12-29",
+        "seenAt": "2026-12-30",
         "learnedAt": "2026-12-28",
         "everLearned": true
       },
       "acquaintance": {
-        "box": 2,
-        "due": "2026-12-30",
-        "correct": 2,
+        "box": 5,
+        "due": "2027-01-15",
+        "correct": 5,
         "wrong": 0,
-        "seenAt": "2026-12-28",
+        "seenAt": "2026-12-30",
         "learnedAt": "2026-12-28",
         "everLearned": true
       },
