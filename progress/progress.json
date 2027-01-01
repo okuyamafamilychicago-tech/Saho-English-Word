@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2027-01-01T00:01:44.087Z",
+  "exportedAt": "2027-01-01T00:03:55.268Z",
   "auto": true,
   "masterVersion": "2026-07-26-batches-1-20",
   "state": {
@@ -3469,6 +3469,26 @@
         "word": "prevail",
         "masteredAt": "2026-12-30",
         "mode": "test"
+      },
+      {
+        "word": "spacious",
+        "masteredAt": "2027-01-01",
+        "mode": "test"
+      },
+      {
+        "word": "endeavor",
+        "masteredAt": "2027-01-01",
+        "mode": "test"
+      },
+      {
+        "word": "fierce",
+        "masteredAt": "2027-01-01",
+        "mode": "test"
+      },
+      {
+        "word": "ignorant",
+        "masteredAt": "2027-01-01",
+        "mode": "test"
       }
     ],
     "testWrong": [
@@ -3533,16 +3553,6 @@
         "learnCount": 1
       },
       {
-        "word": "endeavor",
-        "at": "2026-12-30",
-        "learnCount": 2
-      },
-      {
-        "word": "spacious",
-        "at": "2026-12-16",
-        "learnCount": 2
-      },
-      {
         "word": "pedestrian",
         "at": "2026-12-29",
         "learnCount": 1
@@ -3551,10 +3561,15 @@
         "word": "viewpoint",
         "at": "2026-12-29",
         "learnCount": 1
+      },
+      {
+        "word": "sensitive",
+        "at": "2027-01-01",
+        "learnCount": 0
       }
     ],
-    "totalCorrect": 8110,
-    "totalAttempts": 9433,
+    "totalCorrect": 8131,
+    "totalAttempts": 9455,
     "lastSessionDate": "2027-01-01",
     "streak": 1,
     "history": [
@@ -5586,6 +5601,13 @@
         "score": 2,
         "total": 3,
         "mode": "learn"
+      },
+      {
+        "date": "2027-01-01",
+        "climbed": 4,
+        "score": 18,
+        "total": 19,
+        "mode": "test"
       }
     ],
     "srs": {
@@ -6121,10 +6143,10 @@
       },
       "sensitive": {
         "box": 5,
-        "due": "2026-06-22",
-        "correct": 7,
-        "wrong": 1,
-        "seenAt": "2026-06-06"
+        "due": "2027-01-17",
+        "correct": 10,
+        "wrong": 2,
+        "seenAt": "2027-01-01"
       },
       "emerge": {
         "box": 5,
@@ -6135,10 +6157,10 @@
       },
       "internal": {
         "box": 5,
-        "due": "2026-06-22",
-        "correct": 10,
+        "due": "2027-01-17",
+        "correct": 13,
         "wrong": 0,
-        "seenAt": "2026-06-06"
+        "seenAt": "2027-01-01"
       },
       "credit": {
         "box": 5,
@@ -11130,10 +11152,10 @@
       },
       "ignorant": {
         "box": 5,
-        "due": "2027-01-04",
-        "correct": 5,
+        "due": "2027-01-17",
+        "correct": 8,
         "wrong": 0,
-        "seenAt": "2026-12-19",
+        "seenAt": "2027-01-01",
         "learnedAt": "2026-12-19",
         "everLearned": true
       },
@@ -11337,10 +11359,10 @@
       },
       "spacious": {
         "box": 5,
-        "due": "2027-01-13",
-        "correct": 6,
+        "due": "2027-01-17",
+        "correct": 9,
         "wrong": 1,
-        "seenAt": "2026-12-28",
+        "seenAt": "2027-01-01",
         "learnedAt": "2026-12-28",
         "everLearned": true
       },
@@ -11409,19 +11431,19 @@
       },
       "endeavor": {
         "box": 5,
-        "due": "2027-01-15",
-        "correct": 8,
+        "due": "2027-01-17",
+        "correct": 11,
         "wrong": 3,
-        "seenAt": "2026-12-30",
+        "seenAt": "2027-01-01",
         "learnedAt": "2026-12-28",
         "everLearned": true
       },
       "fierce": {
-        "box": 4,
-        "due": "2027-01-05",
-        "correct": 4,
+        "box": 5,
+        "due": "2027-01-17",
+        "correct": 7,
         "wrong": 0,
-        "seenAt": "2026-12-28",
+        "seenAt": "2027-01-01",
         "learnedAt": "2026-12-28",
         "everLearned": true
       },
