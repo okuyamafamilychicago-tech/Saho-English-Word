@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2027-01-01T00:04:10.322Z",
+  "exportedAt": "2027-01-01T00:16:28.911Z",
   "auto": true,
   "masterVersion": "2026-07-26-batches-1-20",
   "state": {
@@ -3568,8 +3568,8 @@
         "learnCount": 1
       }
     ],
-    "totalCorrect": 8134,
-    "totalAttempts": 9458,
+    "totalCorrect": 8135,
+    "totalAttempts": 9459,
     "lastSessionDate": "2027-01-01",
     "streak": 1,
     "history": [
@@ -12183,14 +12183,102 @@
       "nightmare",
       "portray",
       "compensate",
-      "reluctant"
+      "reluctant",
+      "tense",
+      "constraint",
+      "fierce",
+      "primitive",
+      "frighten",
+      "furnish",
+      "endeavor",
+      "metropolitan",
+      "dumb",
+      "outbreak",
+      "commute",
+      "preliminary",
+      "hospitality",
+      "economical",
+      "erase",
+      "ignorant",
+      "supervise",
+      "thereby",
+      "linguistic",
+      "devise",
+      "subscribe",
+      "dignity",
+      "grind",
+      "perfume",
+      "humble",
+      "revive",
+      "prescribe",
+      "sigh",
+      "accelerate",
+      "eternal",
+      "optimistic",
+      "affection",
+      "rally",
+      "gaze",
+      "means",
+      "token",
+      "persist",
+      "minimal",
+      "exotic",
+      "hypothesis",
+      "rational",
+      "flourish",
+      "terrific",
+      "erect",
+      "rotate",
+      "infinite",
+      "alternate",
+      "ethical",
+      "inhabit",
+      "migrate",
+      "literacy",
+      "brutal",
+      "deed",
+      "grief",
+      "merchandise",
+      "gratitude",
+      "competent",
+      "imitate",
+      "herd",
+      "insult",
+      "celebrity",
+      "glow",
+      "chill",
+      "tease",
+      "due",
+      "aesthetic",
+      "enrich",
+      "manuscript",
+      "viewpoint",
+      "revenge",
+      "fascinate",
+      "textile",
+      "spacious",
+      "pedestrian",
+      "fluent",
+      "plead",
+      "wicked",
+      "prevail",
+      "penetrate",
+      "likelihood",
+      "compliment",
+      "acquaintance",
+      "postpone",
+      "hatred",
+      "confine",
+      "inferior",
+      "rage"
     ],
     "reviewRound": {
       "1": 1,
       "2": 1,
       "3": 1,
       "4": 1,
-      "5": 1
+      "5": 1,
+      "6": 1
     },
     "reviewSweep": {
       "1": {
@@ -12514,6 +12602,10 @@
       "5": {
         "round": 3,
         "remaining": []
+      },
+      "6": {
+        "round": 1,
+        "remaining": []
       }
     },
     "reviewDone": 73,
@@ -12566,6 +12658,72 @@
     ],
     "describeDone": 5,
     "schemaVersion": 2,
-    "reviewWrong": []
+    "reviewWrong": [
+      {
+        "word": "gradual",
+        "at": "2027-01-01",
+        "count": 1
+      },
+      {
+        "word": "prejudice",
+        "at": "2027-01-01",
+        "count": 1
+      },
+      {
+        "word": "worthwhile",
+        "at": "2027-01-01",
+        "count": 1
+      },
+      {
+        "word": "adhere",
+        "at": "2027-01-01",
+        "count": 1
+      },
+      {
+        "word": "verbal",
+        "at": "2027-01-01",
+        "count": 1
+      },
+      {
+        "word": "feast",
+        "at": "2027-01-01",
+        "count": 1
+      },
+      {
+        "word": "forbid",
+        "at": "2027-01-01",
+        "count": 1
+      },
+      {
+        "word": "diminish",
+        "at": "2027-01-01",
+        "count": 1
+      },
+      {
+        "word": "heap",
+        "at": "2027-01-01",
+        "count": 1
+      },
+      {
+        "word": "rigid",
+        "at": "2027-01-01",
+        "count": 1
+      },
+      {
+        "word": "formulate",
+        "at": "2027-01-01",
+        "count": 1
+      },
+      {
+        "word": "doctrine",
+        "at": "2027-01-01",
+        "count": 1
+      },
+      {
+        "word": "omit",
+        "at": "2027-01-01",
+        "count": 1
+      }
+    ]
   }
 }
