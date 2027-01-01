@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2027-01-01T00:03:55.268Z",
+  "exportedAt": "2027-01-01T00:04:10.322Z",
   "auto": true,
   "masterVersion": "2026-07-26-batches-1-20",
   "state": {
@@ -3565,11 +3565,11 @@
       {
         "word": "sensitive",
         "at": "2027-01-01",
-        "learnCount": 0
+        "learnCount": 1
       }
     ],
-    "totalCorrect": 8131,
-    "totalAttempts": 9455,
+    "totalCorrect": 8134,
+    "totalAttempts": 9458,
     "lastSessionDate": "2027-01-01",
     "streak": 1,
     "history": [
@@ -5608,6 +5608,13 @@
         "score": 18,
         "total": 19,
         "mode": "test"
+      },
+      {
+        "date": "2027-01-01",
+        "climbed": 0,
+        "score": 1,
+        "total": 1,
+        "mode": "learn"
       }
     ],
     "srs": {
@@ -6144,9 +6151,11 @@
       "sensitive": {
         "box": 5,
         "due": "2027-01-17",
-        "correct": 10,
+        "correct": 11,
         "wrong": 2,
-        "seenAt": "2027-01-01"
+        "seenAt": "2027-01-01",
+        "learnedAt": "2027-01-01",
+        "everLearned": true
       },
       "emerge": {
         "box": 5,
